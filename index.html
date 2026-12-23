@@ -18,14 +18,14 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2064%2064'%3E%3Crect%20width%3D'64'%20height%3D'64'%20fill%3D'%23101214'%2F%3E%3Crect%20x%3D'16'%20y%3D'16'%20width%3D'32'%20height%3D'32'%20transform%3D'rotate(45%2032%2032)'%20fill%3D'none'%20stroke%3D'%23C9D1D9'%20stroke-width%3D'2'%2F%3E%3Ctext%20x%3D'32'%20y%3D'42'%20font-family%3D'Georgia%2Cserif'%20font-size%3D'26'%20font-weight%3D'700'%20text-anchor%3D'middle'%20fill%3D'%23C9D1D9'%3EB%3C%2Ftext%3E%3C%2Fsvg%3E">
 <script>document.documentElement.classList.add('js');</script>
 <link rel="stylesheet" href="css/fonts.css?v=1">
-<link rel="stylesheet" href="css/app.css?v=14">
+<link rel="stylesheet" href="css/app.css?v=15">
 <style>
 :root{--gold:#C9D1D9;--gold2:#e0e4e9;--gold3:#858a8f;--gold-rgb:201,209,217;--bg:#101214;--bg-rgb:16,18,20;--onaccent:#15130c;--bg2:#181a1c;--card:#222426;--card2:#2d2e30;--ink:#eff1f3;--mut:#a0a4aa;--line:rgba(201,209,217,.24);--line2:rgba(255,255,255,.09);--disp:'Prata',Georgia,serif;--body:'Golos Text',system-ui,sans-serif;--script:'Marck Script',cursive}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Florist","name":"Цветочный бутик «Butonelli»","url":"https://fitfuuxdev.github.io/butonelli-krsk/","image":"https://fitfuuxdev.github.io/butonelli-krsk/img/butonelli-krsk/og.jpg","telephone":"+79233532052","address":{"@type":"PostalAddress","streetAddress":"улица Партизана Железняка, 53 ст1","addressLocality":"Красноярск","addressRegion":"Красноярский край","addressCountry":"RU"},"geo":{"@type":"GeoCoordinates","latitude":"56.040795","longitude":"92.938507"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9","reviewCount":"187","bestRating":"5"},"priceRange":"₽₽","openingHours":["Mo-Su 00:00-24:00"],"sameAs":["https://t.me/+79233532052","https://vk.ru/butonelli24"]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Butonelli","item":"https://fitfuuxdev.github.io/butonelli-krsk/"}]}</script>
 </head>
-<body data-style="d">
+<body data-style="f" data-anim="left" data-decor="soft">
 
 <div id="pl" class="pl" aria-hidden="true"><span class="pl__mark">B</span><span class="pl__name">Butonelli</span><span class="pl__bar"><i></i></span></div>
 <div id="prog" aria-hidden="true"></div>
@@ -74,6 +74,9 @@
         <figure class="hero__photo">
           <img src="img/butonelli-krsk/hero-lg.webp" alt="Butonelli — цветы в Красноярске" width="1440" height="810" fetchpriority="high">
           <span class="hero__sheen" aria-hidden="true"></span>
+        </figure>
+        <figure class="hero__photo hero__photo--sub" aria-hidden="true">
+          <img src="img/butonelli-krsk/g01-sm.webp" alt="" loading="lazy" width="600" height="450">
         </figure>
       </div>
       <div class="hero__badge hero__badge--rating" data-par="-0.05"><b>★ 4,9</b><small>187 отзывов на 2ГИС</small></div>
@@ -162,11 +165,31 @@
   </div>
 </section>
 
+<section class="sec budgetsec" id="calc">
+  <div class="wrap">
+    <div class="sec__head" data-rv>
+      <div class="sec__tl"><span class="sec__num">04 · Калькулятор бюджета</span><h2>Подберём букет <em>под ваш бюджет</em></h2></div>
+      <p class="sec__lead">Двиньте ползунок — покажем, сколько позиций прайса укладывается в сумму, и подготовим сообщение для чата.</p>
+    </div>
+    <div class="budget" data-budget data-wa="" data-chat="https://t.me/+79233532052" data-qlabel="Написать в Telegram" data-prices="[3000,4550,5650,6050,4650,6150,8380,9690,18450,33000,36000,5350,3350,3800,4310,5900,2100,5650,5300,2950,3250,4200,3580,8920,12800,2350,3450,1900,5350,4030,4650,3400,5100,380,120,550,380,380,380,480,350,480,150,1000,550,380,500,150,350,170,1290,2350,2350,4100,2710,3500,1290,1950,2250,5890,6850,5200,4580,2100,6500,2500,10000,5400,8700,3300,6000,9100,5000,7950,4100,3500,3190,500,23000,14000,11000,3000,3800]">
+      <div class="budget__row">
+        <label class="budget__lab" for="bg-butonelli-krsk">Ваш бюджет</label>
+        <input class="budget__range" id="bg-butonelli-krsk" type="range" min="1000" max="20000" step="500" value="5000">
+        <output class="budget__out" data-bout>5 000 ₽</output>
+      </div>
+      <p class="budget__res" data-bres></p>
+      <div class="budget__act">
+        <a class="btn-gold" data-blink href="https://t.me/+79233532052" target="_blank" rel="noopener"><span>Написать в Telegram</span><i>→</i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
 
 <section class="sec price" id="price">
   <div class="wrap">
     <div class="sec__head" data-rv>
-      <div class="sec__tl"><span class="sec__num">04 · Прайс</span><h2>Цены <em>без сюрпризов</em></h2></div>
+      <div class="sec__tl"><span class="sec__num">05 · Прайс</span><h2>Цены <em>без сюрпризов</em></h2></div>
       <p class="sec__lead">83 позиции из прайса салона в 2ГИС. Выберите категорию — покажем состав и стоимость.</p>
     </div>
     <div data-tabs><div class="tabs" role="tablist"><button type="button" class="tb on" data-tab="g0" role="tab">Букеты</button><button type="button" class="tb" data-tab="g1" role="tab">Цветы</button><button type="button" class="tb" data-tab="g2" role="tab">1 сентября</button><button type="button" class="tb" data-tab="g3" role="tab">Композиции</button><button type="button" class="tb" data-tab="g4" role="tab">День матери</button><button type="button" class="tb" data-tab="g5" role="tab">Вазы</button><button type="button" class="tb" data-tab="g6" role="tab">Растения для дома</button><button type="button" class="tb" data-tab="g7" role="tab">Свадебная флористика🤍</button></div><div class="panel on" data-panel="g0"><div class="plists"><ul class="plist"><li><span>Букет из гипсофилы</span><b>3000 ₽</b></li><li><span>Букет &quot;Вернисаж&quot;</span><b>4550 ₽</b></li><li><span>15 красных роз</span><b>5650 ₽</b></li><li><span>15 роз</span><b>6050 ₽</b></li><li><span>Букет &quot;Ромашковая нежность&quot;</span><b>4650 ₽</b></li><li><span>Букет из хризантем</span><b>6150 ₽</b></li><li><span>21 роза</span><b>8380 ₽</b></li><li><span>Букет из 25 роз</span><b>9690 ₽</b></li><li><span>51 белая роза</span><b>18450 ₽</b></li><li><span>101 красная роза</span><b>33000 ₽</b></li><li><span>101 кремовая роза</span><b>36000 ₽</b></li><li><span>Букет «Дежурный»</span><b>5350 ₽</b></li><li><span>Букет «Tessa»</span><b>3350 ₽</b></li><li><span>Букет «Белое облако»</span><b>3800 ₽</b></li><li><span>Букет «Страсть»</span><b>4310 ₽</b></li><li><span>Букет «Изобилие»</span><b>5900 ₽</b></li><li><span>Букет «Первая Любовь»</span><b>2100 ₽</b></li></ul><ul class="plist"><li><span>Моно букет из бордовых роз</span><b>5650 ₽</b></li><li><span>Букет «Чистая любовь»</span><b>5300 ₽</b></li><li><span>Букет из мини-роз</span><b>2950–4650 ₽</b></li><li><span>Букет «Красный бархат»</span><b>3250 ₽</b></li><li><span>Букет «Малиновая Зефирка»</span><b>4200 ₽</b></li><li><span>Букет из 19 Мини Роз</span><b>3580 ₽</b></li><li><span>Букет « Лёд и Пламя»</span><b>8920 ₽</b></li><li><span>Моно букет из 35 бордовых роз</span><b>12800 ₽</b></li><li><span>Букет «Лаванда»</span><b>2350 ₽</b></li><li><span>Букет «Ромашковое Поле»</span><b>3450 ₽</b></li><li><span>Букет Комплимент</span><b>1900 ₽</b></li><li><span>Моно букет из ярких кустовых роз</span><b>5350 ₽</b></li><li><span>Моно букет из 11 альстромерий</span><b>4030 ₽</b></li><li><span>Моно букет из 11 кустовых хризантем</span><b>4650 ₽</b></li><li><span>Букет «романтика»</span><b>3400 ₽</b></li><li><span>Букет «коралловые рифы»</span><b>5100 ₽</b></li></ul></div></div><div class="panel" data-panel="g1"><div class="plists"><ul class="plist"><li><span>Хризантема кустовая</span><b>380 ₽</b></li><li><span>Гвоздика</span><b>120 ₽</b></li><li><span>Кустовая роза</span><b>550 ₽</b></li><li><span>Хризантема кустовая</span><b>380 ₽</b></li><li><span>Роза Канделайт</span><b>380 ₽</b></li><li><span>Французская роза</span><b>380 ₽</b></li><li><span>Эустома</span><b>480 ₽</b></li><li><span>Гипсофила</span><b>350 ₽</b></li><li><span>Маттиола</span><b>480 ₽</b></li></ul><ul class="plist"><li><span>Эвкалипт</span><b>150–350 ₽</b></li><li><span>Гортензия</span><b>1000 ₽</b></li><li><span>Ранункулюсы</span><b>550 ₽</b></li><li><span>Кустовая хризантема (цветная)</span><b>380 ₽</b></li><li><span>Одноголовая хризантема Магнум</span><b>500 ₽</b></li><li><span>Диантус (цветной)</span><b>150 ₽</b></li><li><span>Гербера</span><b>350 ₽</b></li><li><span>Мини-Роза Кения</span><b>170 ₽</b></li></ul></div></div><div class="panel" data-panel="g2"><div class="plists"><ul class="plist"><li><span>Букет « первый звонок»</span><b>1290 ₽</b></li><li><span>Букет «первое сентября»</span><b>2350 ₽</b></li><li><span>Букет «нежное утро 1 сентября»</span><b>2350 ₽</b></li><li><span>Букет «отличница»</span><b>4100 ₽</b></li><li><span>Букет «первый учитель»</span><b>от 2710 ₽</b></li></ul><ul class="plist"><li><span>Букеты сборные «От класса»</span><b>3500–12000 ₽</b></li><li><span>Букет ,,первый раз в первый класс,,</span><b>1290–2100 ₽</b></li><li><span>Букет</span><b>1950 ₽</b></li><li><span>Букет</span><b>2250 ₽</b></li></ul></div></div><div class="panel" data-panel="g3"><div class="plists"><ul class="plist"><li><span>Композиция 1</span><b>5890 ₽</b></li><li><span>Композиция 2</span><b>6850 ₽</b></li><li><span>Композиция «жемчужина»</span><b>5200 ₽</b></li><li><span>Композиция 3</span><b>4580 ₽</b></li><li><span>Композиция 4</span><b>2100 ₽</b></li><li><span>Композиция «маленькая нежность»</span><b>6500 ₽</b></li><li><span>Композиция «полянка»</span><b>2500–5000 ₽</b></li><li><span>Композиция в корзинах</span><b>от 10000 ₽</b></li></ul></div></div><div class="panel" data-panel="g4"><div class="plists"><ul class="plist"><li><span>Букет ,,нежность мамы,,</span><b>5400 ₽</b></li><li><span>Букет «тепло мамы»</span><b>8700 ₽</b></li><li><span>Для мамочки</span><b>3300 ₽</b></li><li><span>Букет «первая Любовь» (мама -первая любовь в жизни )</span><b>6000 ₽</b></li><li><span>Букет «главная женщина»</span><b>9100 ₽</b></li><li><span>Букет «красный бархат»</span><b>5000 ₽</b></li></ul></div></div><div class="panel" data-panel="g5"><div class="plists"><ul class="plist"><li><span>Ваза &quot;бушующие волны&quot;</span><b>7950 ₽</b></li><li><span>Ваза &quot;шар&quot;</span><b>4100 ₽</b></li><li><span>Ваза Эксклюзив мини</span><b>3500 ₽</b></li><li><span>Ваза &quot;капель&quot;</span><b>3190 ₽</b></li><li><span>Вазы ассорти</span><b>500 ₽</b></li></ul></div></div><div class="panel" data-panel="g6"><div class="plists"><ul class="plist"><li><span>Фикус</span><b>23000 ₽</b></li><li><span>Фикус ,,Андрей ,,</span><b>14000 ₽</b></li><li><span>Юкка</span><b>11000 ₽</b></li></ul></div></div><div class="panel" data-panel="g7"><div class="plists"><ul class="plist"><li><span>Свадебные букеты</span><b>от 3000 ₽</b></li><li><span>Для невесты</span><b>3800–5500 ₽</b></li></ul></div></div></div><p class="price-note">Цены из карточки 2ГИС на сегодня. Актуальную стоимость уточняйте в мессенджере или по телефону.</p>
@@ -176,7 +199,7 @@
 <section class="sec" id="photos">
   <div class="wrap">
     <div class="sec__head" data-rv>
-      <div class="sec__tl"><span class="sec__num">05 · Фото</span><h2>Фото <em>из карточки</em></h2></div>
+      <div class="sec__tl"><span class="sec__num">06 · Фото</span><h2>Фото <em>из карточки</em></h2></div>
       <p class="sec__lead">346 фото в карточке 2ГИС — здесь лучшие из них. Нажмите на фото, чтобы открыть крупно.</p>
     </div>
     <div class="gal">
@@ -198,7 +221,7 @@
 <section class="sec sec--alt" id="reviews">
   <div class="wrap">
     <div class="sec__head" data-rv>
-      <div class="sec__tl"><span class="sec__num">06 · Отзывы</span><h2>Что говорят <em>клиенты</em></h2></div>
+      <div class="sec__tl"><span class="sec__num">07 · Отзывы</span><h2>Что говорят <em>клиенты</em></h2></div>
       <p class="sec__lead">4,9 на 2ГИС · 187 оценок в карточке 2ГИС.</p>
     </div>
     <div class="revs">
@@ -215,7 +238,7 @@
 <section class="sec" id="how">
   <div class="wrap">
     <div class="sec__head" data-rv>
-      <div class="sec__tl"><span class="sec__num">07 · Как заказать</span><h2>От идеи до <em>букета</em></h2></div>
+      <div class="sec__tl"><span class="sec__num">08 · Как заказать</span><h2>От идеи до <em>букета</em></h2></div>
     </div>
     <div class="steps">
       <div class="step" data-rv><span class="step__n">01</span><h3 class="step__t">Выбираете букет</h3><p class="step__d">Смотрите каталог и прайс на сайте или сразу пишете в мессенджер — подскажем, что подойдёт.</p></div>
@@ -229,7 +252,7 @@
 <section class="sec sec--alt" id="faq">
   <div class="wrap">
     <div class="sec__head" data-rv>
-      <div class="sec__tl"><span class="sec__num">08 · Вопросы</span><h2>Частые <em>вопросы</em></h2></div>
+      <div class="sec__tl"><span class="sec__num">09 · Вопросы</span><h2>Частые <em>вопросы</em></h2></div>
     </div>
     <div class="faq">
       <details class="acc" data-rv>
@@ -255,7 +278,7 @@
 <section class="sec" id="contacts">
   <div class="wrap">
     <div class="sec__head" data-rv>
-      <div class="sec__tl"><span class="sec__num">09 · Контакты</span><h2>Напишите — <em>подберём</em> букет</h2></div>
+      <div class="sec__tl"><span class="sec__num">10 · Контакты</span><h2>Напишите — <em>подберём</em> букет</h2></div>
       <p class="sec__lead">Ответим в мессенджере или по телефону, предложим варианты и назовём цену.</p>
     </div>
     <div class="cont__grid">
@@ -293,6 +316,6 @@
   </div>
 </div>
 
-<script src="js/app.js?v=14" defer></script>
+<script src="js/app.js?v=15" defer></script>
 </body>
 </html>
